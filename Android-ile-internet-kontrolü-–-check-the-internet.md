@@ -25,4 +25,6 @@
 ***
 Uygulamada içi görüntüler
 
+![](http://i0.wp.com/fatihtuzen.com/wp-content/uploads/2016/06/internet-kontrol-basarili.png?resize=169%2C300)
 
+![](http://i0.wp.com/fatihtuzen.com/wp-content/uploads/2016/06/internet-kontrol-basarisiz.png?resize=210%2C400)
